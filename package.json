@@ -1,0 +1,30 @@
+{
+  "name": "logbot",
+  "version": "1.0.0",
+  "description": "Discord server logging bot with beautiful canvas-generated visuals",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "logging",
+    "audit",
+    "moderation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.44",
+    "dayjs": "^1.11.10",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.1",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.7"
+  }
+}
